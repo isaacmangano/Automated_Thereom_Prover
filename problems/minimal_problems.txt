@@ -1,0 +1,359 @@
+fof(v1,conjecture,
+    ![X]: (((p(X) => h(X)) & (p(X) => t(X))) => (p(X) => (h(X) & t(X)))) ).
+
+fof(v2,conjecture,
+    ![X]: ((~s(X) & ~r(X)) => ~(s(X) | r(X))) ).
+
+fof(v3,conjecture,
+    ![X]: ((p(X) => (s(X) & q(X))) => ((p(X) => s(X)) & (p(X) => q(X)))) ).
+
+fof(v4,conjecture,
+    ![X]: (((s(X) => r(X)) & (s(X) => p(X))) => (s(X) => (r(X) & p(X)))) ).
+
+fof(v5,conjecture,
+    ![X]: ((r(X) => p(X)) => ((p(X) => t(X)) => ((t(X) => q(X)) => (r(X) => q(X))))) ).
+
+fof(v6,conjecture,
+    (![X]: (q(X) => p(X)) => (?[X]: q(X) => ?[X]: p(X))) ).
+
+fof(v7,conjecture,
+    ![X]: ((h(X) => (q(X) => r(X))) => ((h(X) & q(X)) => r(X))) ).
+
+fof(v8,conjecture,
+    ![X]: (((h(X) => q(X)) & (h(X) => s(X))) => (h(X) => (q(X) & s(X)))) ).
+
+fof(v9,conjecture,
+    ![X]: (~s(X) => (s(X) => r(X))) ).
+
+fof(v10,conjecture,
+    ![X]: (((t(X) => r(X)) => t(X)) => t(X)) ).
+
+fof(v11,conjecture,
+    (![X]: ![Y]: t(X,Y) => ![Y]: ![X]: t(X,Y)) ).
+
+fof(v12,conjecture,
+    ![X]: ((q(X) & ~q(X)) => p(X)) ).
+
+fof(v13,conjecture,
+    ![X]: ((r(X) & q(X)) => q(X)) ).
+
+fof(v14,conjecture,
+    ![X]: (g(X) => (t(X) => g(X))) ).
+
+fof(v15,conjecture,
+    ![X]: ((t(X) => (s(X) & r(X))) => ((t(X) => s(X)) & (t(X) => r(X)))) ).
+
+fof(v16,conjecture,
+    ![X]: ((~q(X) & ~s(X)) => ~(q(X) | s(X))) ).
+
+fof(v17,conjecture,
+    ![X]: (h(X) => h(X)) ).
+
+fof(v18,conjecture,
+    ![X]: ((t(X) => s(X)) => ((s(X) => r(X)) => ((r(X) => q(X)) => (t(X) => q(X))))) ).
+
+fof(v19,conjecture,
+    ![X]: (h(X) => (g(X) => h(X))) ).
+
+fof(v20,conjecture,
+    ![X]: ((t(X) => (q(X) => r(X))) => ((t(X) & q(X)) => r(X))) ).
+
+fof(v21,conjecture,
+    ![X]: ((p(X) => (t(X) & r(X))) => ((p(X) => t(X)) & (p(X) => r(X)))) ).
+
+fof(v22,conjecture,
+    ![X]: (((s(X) => r(X)) & (s(X) => q(X))) => (s(X) => (r(X) & q(X)))) ).
+
+fof(v23,conjecture,
+    ![X]: (t(X) => t(X)) ).
+
+fof(v24,conjecture,
+    ![X]: (((q(X) => r(X)) & (q(X) => h(X))) => (q(X) => (r(X) & h(X)))) ).
+
+fof(v25,conjecture,
+    ![X]: (((s(X) => p(X)) => s(X)) => s(X)) ).
+
+fof(v26,conjecture,
+    (![X]: ![Y]: q(X,Y) => ![Y]: ![X]: q(X,Y)) ).
+
+fof(v27,conjecture,
+    ![X]: ((r(X) => s(X)) => ((s(X) => t(X)) => ((t(X) => p(X)) => (r(X) => p(X))))) ).
+
+fof(v28,conjecture,
+    ![X]: (g(X) => (s(X) | g(X))) ).
+
+fof(v29,conjecture,
+    ![X]: ((h(X) & alive(X)) => alive(X)) ).
+
+fof(v30,conjecture,
+    ?[X]: (s(X) => s(X)) ).
+
+fof(v31,conjecture,
+    ![X]: (((h(X) => p(X)) & (h(X) => r(X))) => (h(X) => (p(X) & r(X)))) ).
+
+fof(v32,conjecture,
+    ![X]: (alive(X) => (t(X) | alive(X))) ).
+
+fof(v33,conjecture,
+    ![X]: (((r(X) => t(X)) => r(X)) => r(X)) ).
+
+fof(v34,conjecture,
+    ![X]: ((p(X) => (s(X) => r(X))) => ((p(X) & s(X)) => r(X))) ).
+
+fof(v35,conjecture,
+    ![X]: (q(X) => (t(X) => q(X))) ).
+
+fof(v36,conjecture,
+    ![X]: ((~r(X) & ~q(X)) => ~(r(X) | q(X))) ).
+
+fof(v37,conjecture,
+    ![X]: (((p(X) => q(X)) => p(X)) => p(X)) ).
+
+fof(v38,conjecture,
+    ![X]: (~(q(X) | s(X)) => (~q(X) & ~s(X))) ).
+
+fof(v39,conjecture,
+    ![X]: (((h(X) & q(X)) => r(X)) => (h(X) => (q(X) => r(X)))) ).
+
+fof(v40,conjecture,
+    ![X]: ((r(X) & g(X)) => r(X)) ).
+
+fof(v41,conjecture,
+    ![X]: ((q(X) => (h(X) => p(X))) => ((q(X) & h(X)) => p(X))) ).
+
+fof(v42,conjecture,
+    (![X]: ![Y]: t(X,Y) => ![Y]: ![X]: t(X,Y)) ).
+
+fof(v43,conjecture,
+    ![X]: (((t(X) => s(X)) => t(X)) => t(X)) ).
+
+fof(v44,conjecture,
+    ![X]: (((r(X) & p(X)) => t(X)) => (r(X) => (p(X) => t(X)))) ).
+
+fof(v45,conjecture,
+    ![X]: ((p(X) => (r(X) & q(X))) => ((p(X) => r(X)) & (p(X) => q(X)))) ).
+
+fof(v46,conjecture,
+    ![X]: ((r(X) => s(X)) => ((s(X) => t(X)) => ((t(X) => q(X)) => (r(X) => q(X))))) ).
+
+fof(v47,conjecture,
+    ![X]: ((p(X) => (t(X) => q(X))) => ((p(X) & t(X)) => q(X))) ).
+
+fof(v48,conjecture,
+    ?[X]: (r(X) => r(X)) ).
+
+fof(v49,conjecture,
+    ![X]: ((r(X) => s(X)) => (~s(X) => ~r(X))) ).
+
+fof(v50,conjecture,
+    ![X]: ((s(X) => (h(X) => q(X))) => ((s(X) & h(X)) => q(X))) ).
+
+fof(v51,conjecture,
+    ![X]: (s(X) => s(X)) ).
+
+fof(v52,conjecture,
+    (![X]: (s(X) => t(X)) => (?[X]: s(X) => ?[X]: t(X))) ).
+
+fof(v53,conjecture,
+    ![X]: (((s(X) & r(X)) => h(X)) => (s(X) => (r(X) => h(X)))) ).
+
+fof(v54,conjecture,
+    ![X]: ((alive(X) & t(X)) => alive(X)) ).
+
+fof(v55,conjecture,
+    ![X]: ((r(X) => (q(X) => h(X))) => ((r(X) & q(X)) => h(X))) ).
+
+fof(v56,conjecture,
+    ![X]: ((q(X) => t(X)) => (~t(X) => ~q(X))) ).
+
+fof(v57,conjecture,
+    ![X]: (~(r(X) | p(X)) => (~r(X) & ~p(X))) ).
+
+fof(v58,conjecture,
+    ![X]: ((r(X) => (h(X) & s(X))) => ((r(X) => h(X)) & (r(X) => s(X)))) ).
+
+fof(v59,conjecture,
+    ![X]: (r(X) => (t(X) | r(X))) ).
+
+fof(v60,conjecture,
+    ![X]: (h(X) => (t(X) => h(X))) ).
+
+fof(v61,conjecture,
+    ![X]: (((t(X) & q(X)) => p(X)) => (t(X) => (q(X) => p(X)))) ).
+
+fof(v62,conjecture,
+    ![X]: (~(s(X) | t(X)) => (~s(X) & ~t(X))) ).
+
+fof(v63,conjecture,
+    ![X]: ((s(X) => q(X)) => ((q(X) => r(X)) => ((r(X) => t(X)) => (s(X) => t(X))))) ).
+
+fof(v64,conjecture,
+    ![X]: (t(X) => (h(X) => t(X))) ).
+
+fof(v65,conjecture,
+    ![X]: (~(h(X) | t(X)) => (~h(X) & ~t(X))) ).
+
+fof(v66,conjecture,
+    ?[X]: (g(X) => g(X)) ).
+
+fof(v67,conjecture,
+    ![X]: (r(X) => (r(X) | t(X))) ).
+
+fof(v68,conjecture,
+    ![X]: (~(h(X) | t(X)) => (~h(X) & ~t(X))) ).
+
+fof(v69,conjecture,
+    (![X]: ![Y]: p(X,Y) => ![Y]: ![X]: p(X,Y)) ).
+
+fof(v70,conjecture,
+    ![X]: ((q(X) => (s(X) & p(X))) => ((q(X) => s(X)) & (q(X) => p(X)))) ).
+
+fof(v71,conjecture,
+    ![X]: (s(X) => (g(X) | s(X))) ).
+
+fof(v72,conjecture,
+    ![X]: (~p(X) => (p(X) => h(X))) ).
+
+fof(v73,conjecture,
+    ![X]: (((s(X) => p(X)) => s(X)) => s(X)) ).
+
+fof(v74,conjecture,
+    ![X]: ((q(X) & t(X)) => q(X)) ).
+
+fof(v75,conjecture,
+    ![X]: (~(s(X) | p(X)) => (~s(X) & ~p(X))) ).
+
+fof(v76,conjecture,
+    ![X]: ((r(X) => (p(X) & s(X))) => ((r(X) => p(X)) & (r(X) => s(X)))) ).
+
+fof(v77,conjecture,
+    (![X]: ![Y]: t(X,Y) => ![Y]: ![X]: t(X,Y)) ).
+
+fof(v78,conjecture,
+    ![X]: ((q(X) => (t(X) => p(X))) => ((q(X) & t(X)) => p(X))) ).
+
+fof(v79,conjecture,
+    ![X]: (((s(X) => t(X)) & (s(X) => h(X))) => (s(X) => (t(X) & h(X)))) ).
+
+fof(v80,conjecture,
+    ![X]: (~(p(X) | t(X)) => (~p(X) & ~t(X))) ).
+
+fof(v81,conjecture,
+    ![X]: (~r(X) => (r(X) => p(X))) ).
+
+fof(v82,conjecture,
+    ![X]: ((p(X) => s(X)) => (~s(X) => ~p(X))) ).
+
+fof(v83,conjecture,
+    ![X]: ((~h(X) & ~p(X)) => ~(h(X) | p(X))) ).
+
+fof(v84,conjecture,
+    ![X]: (((t(X) & p(X)) => q(X)) => (t(X) => (p(X) => q(X)))) ).
+
+fof(v85,conjecture,
+    ![X]: (((q(X) => t(X)) & (q(X) => p(X))) => (q(X) => (t(X) & p(X)))) ).
+
+fof(v86,conjecture,
+    (![X]: (q(X) => s(X)) => (?[X]: q(X) => ?[X]: s(X))) ).
+
+fof(v87,conjecture,
+    ![X]: (((p(X) => r(X)) => p(X)) => p(X)) ).
+
+fof(v88,conjecture,
+    ![X]: (q(X) => (t(X) | q(X))) ).
+
+fof(v89,conjecture,
+    ![X]: ((q(X) => r(X)) => ((r(X) => s(X)) => ((s(X) => p(X)) => (q(X) => p(X))))) ).
+
+fof(v90,conjecture,
+    (![X]: ![Y]: s(X,Y) => ![Y]: ![X]: s(X,Y)) ).
+
+fof(v91,conjecture,
+    ![X]: (~(s(X) | r(X)) => (~s(X) & ~r(X))) ).
+
+fof(v92,conjecture,
+    ![X]: (~(r(X) | q(X)) => (~r(X) & ~q(X))) ).
+
+fof(v93,conjecture,
+    ?[X]: (t(X) => t(X)) ).
+
+fof(v94,conjecture,
+    ![X]: ((r(X) & alive(X)) => alive(X)) ).
+
+fof(v95,conjecture,
+    ![X]: ((s(X) => (r(X) & p(X))) => ((s(X) => r(X)) & (s(X) => p(X)))) ).
+
+fof(v96,conjecture,
+    ![X]: ((t(X) => (q(X) & r(X))) => ((t(X) => q(X)) & (t(X) => r(X)))) ).
+
+fof(v97,conjecture,
+    ![X]: ((t(X) => q(X)) => (~q(X) => ~t(X))) ).
+
+fof(v98,conjecture,
+    ![X]: ((~t(X) & ~q(X)) => ~(t(X) | q(X))) ).
+
+fof(v99,conjecture,
+    ![X]: ((p(X) => s(X)) => ((s(X) => r(X)) => ((r(X) => q(X)) => (p(X) => q(X))))) ).
+
+fof(v100,conjecture,
+    ![X]: (~(h(X) | r(X)) => (~h(X) & ~r(X))) ).
+
+fof(i1,conjecture,
+    ![X]: (~(q(X) & s(X)) => (~q(X) & ~s(X))) ).
+
+fof(i2,conjecture,
+    (((r(X) => t(X)) & (p(X) => t(X))) => (r(X) => p(X))) ).
+
+fof(i3,conjecture,
+    ![X]: (~(r(X) & t(X)) => (~r(X) & ~t(X))) ).
+
+fof(i4,conjecture,
+    ![X]: (~(p(X) & s(X)) => (~p(X) & ~s(X))) ).
+
+fof(i5,conjecture,
+    (((p(X) => s(X)) & (q(X) => s(X))) => (p(X) => q(X))) ).
+
+fof(i6,conjecture,
+    ((![X]: (h(X) => p(X)) & ~h(a)) => ~p(a)) ).
+
+fof(i7,conjecture,
+    (((r(X) => p(X)) & (t(X) => p(X))) => (r(X) => t(X))) ).
+
+fof(i8,conjecture,
+    ((![X]: (h(X) => s(X)) & h(a)) => ~s(a)) ).
+
+fof(i9,conjecture,
+    ![X]: (~(p(X) & q(X)) => (~p(X) & ~q(X))) ).
+
+fof(i10,conjecture,
+    ((![X]: (r(X) => p(X)) & ~r(a)) => ~p(a)) ).
+
+fof(i11,conjecture,
+    ![X]: (~(r(X) & s(X)) => (~r(X) & ~s(X))) ).
+
+fof(i12,conjecture,
+    (?[X]: q(X) => ![X]: q(X)) ).
+
+fof(i13,conjecture,
+    ((q(a) & t(a)) => s(a)) ).
+
+fof(i14,conjecture,
+    ((![X]: (q(X) => r(X)) & ~q(a)) => ~r(a)) ).
+
+fof(i15,conjecture,
+    ((s(a) & alive(a)) => h(a)) ).
+
+fof(i16,conjecture,
+    ((alive(a) & g(a)) => happy(a)) ).
+
+fof(i17,conjecture,
+    ((![X]: (g(X) => h(X)) & h(a)) => g(a)) ).
+
+fof(i18,conjecture,
+    (((s(X) => r(X)) & (t(X) => r(X))) => (s(X) => t(X))) ).
+
+fof(i19,conjecture,
+    ((![X]: (g(X) => p(X)) & g(a)) => ~p(a)) ).
+
+fof(i20,conjecture,
+    (?[X]: alive(X) => ![X]: alive(X)) ).
