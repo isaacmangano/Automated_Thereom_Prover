@@ -81,8 +81,6 @@ replace (Exists x f) v t
   | x == v = Exists x f -- do not replace inside shadowed variable
   | otherwise = Exists x (replace f v t)
 
-
-
 -- getVariableDomain :: Formula -> String -> [String]
 -- getVariableDomain Exists var formula 
 

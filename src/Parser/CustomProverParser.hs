@@ -1,6 +1,7 @@
 module Parser.CustomProverParser where
 import CustomProverTypes
 import Data.Char
+import Prelude
 
 tokenize :: String -> [String]
 tokenize [] = []

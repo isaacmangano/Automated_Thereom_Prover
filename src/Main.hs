@@ -1,4 +1,4 @@
-module Main where
+-- module Main where
 import CustomProverTypes
 import Prover.CustomProverState
 import Prover.CustomProverPreprocessing
@@ -6,6 +6,8 @@ import Prover.Main.CustomProverProver
 import Parser.CustomProverParser
 import Control.Monad.State
 import Prover.Main.CustomProverHelpers
+import Prelude
+import Data.Time.Clock (getCurrentTime, diffUTCTime)
 
 main :: IO ()
 main =
@@ -22,10 +24,11 @@ main =
     -- result <- evalStateT (processSequent (Sequent ([skolemised], []))) St {counter = 1, usedVariables = []}
     -- print (result)
     
-    content <- readFile "../problems/gen_problems/valid_problems.txt"
+    content <- readFile "../problems/minimal_problems.txt"
     let results = parseFile content
     print (length results)
     mapM_ print results
+    start <- getCurrentTime
     isValidResults <- mapM (\tptp -> do
       let ast = extractFormula tptp
       let tableau = tableauForm (Not ast)
@@ -37,5 +40,8 @@ main =
       print result
       return result
       ) results
+    end <- getCurrentTime
     let resAccuracy = accuracy isValidResults
+    let elapsedTime = (diffUTCTime end start)
     print (show resAccuracy)
+    print (show elapsedTime)
