@@ -29,7 +29,7 @@ fresh = do
   let var = "c" ++ show (i)
   addVariable var
   vars <- gets usedVariables
-  liftIO $ print (show vars)
+  -- liftIO $ print (show vars)
   return var
 
 addVariable :: Variable -> M ()

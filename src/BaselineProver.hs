@@ -1,9 +1,11 @@
 import Data.Char
 import Data.List
--- import JustParser
 import Parser.CustomProverParser
 import CustomProverTypes(Formula (Pred, Not, And, Or, Implies, Forall, Exists), Term (Var, Func))
 import Data.Time.Clock (getCurrentTime, diffUTCTime)
+import Control.Exception (evaluate)
+import Control.DeepSeq (force)
+import Metrics
 
 newtype Sequent = Sequent ([Formula], [Formula], Int)
 
@@ -11,21 +13,6 @@ type Counter = Int
 
 data Side = L | R
 
--- data Term
---   = Var String
---   | Func String [Term]
---   deriving (Eq, Show)
-
--- data Formula
---   = Pred String [Term]
---   | Not Formula
---   | And Formula Formula
---   | Or Formula Formula
---   | Implies Formula Formula
---   | Forall String Formula
---   | Exists String Formula
---   deriving (Eq, Show)
-  
 data TPTP
     = FOF String String Formula 
     deriving (Show)
@@ -59,8 +46,6 @@ replace (Exists x f) v t
   | x == v = Exists x f
   | otherwise = Exists x (replace f v t)
 
--- pattern match for Pred and replace v with "c" ++ i else recursivly search nested formulas
--- replace (Exists v f) i =
 -- Basic Operations (LEFT)
 -- _______________________
 processLeft :: Formula -> Counter -> ([([Formula], [Formula])], Counter)
@@ -162,43 +147,20 @@ processSequent (Sequent (l, r, i) ) count
 main :: IO ()
 main =
   do
-    content <- readFile "../problems/minimal_problems.txt"
+    content <- readFile "../problems/gen_problems/invalid_problems.txt"
     let results = parseFile content
-    print (length results)
-    mapM_ print results
-    start <- getCurrentTime
-    isValidResults <- mapM (\tptp -> do
+    (isValidResults, times) <- fmap unzip $ mapM (\tptp -> do
+      start <- getCurrentTime
       let ast = extractFormula tptp
-      print ("processing formula: " ++ (show ast))
-      -- let sequent = Sequent ([], [ast], 1)
       let result = (processSequent (Sequent ([], [ast], 1)) 0)
-      -- let tableau = tableauForm (Not ast)
-      -- let skolemised = evalState (skolemise tableau []) (SkolemSt 0)
-      -- TODO: instatitate exist qunatifiers with fresh variables, skolemise if neccesary
-      -- TODO: instantiate forall quantifiers with free variables
-      -- result <- evalStateT (processSequent (Sequent ([], [ast]))) St {counter = 1, usedVariables = []}
-      -- result <- evalStateT (processSequent (Sequent ([], [ast]))) St {counter = 1, usedVariables = []}
-      print result
-      return result
+      evaluate (force result)
+      end <- getCurrentTime
+      let elapsedTime = (diffUTCTime end start)
+      return (result, elapsedTime)
       ) results
-    end <- getCurrentTime
     let resAccuracy = accuracy isValidResults
-    let elapsedTime = (diffUTCTime end start)
     print (show resAccuracy)
-    print (show elapsedTime)
-    -- let input = "forall x . P(x) -> exists y . Q(x,y) & ~R(y)"
-    -- let input = "forall x. P(x) -> forall x. P(x)"
-    -- -- let input = "forall x . P(x) -> exists y . P(y)"
-    -- let tokens = tokenize input
-    -- --   print tokens
-
-    -- let (ast, _) = parseFormula tokens
-    -- let sequent = Sequent ([ast], [And (Pred "P" [Var "x"]) (Pred "P" [Var "y"])], 1)
-    -- --   print (identity sequent)
-    -- -- print (processLeft (Implies (Pred "P" [Var "x"]) (Pred "P" [Var "y"])) 3)
-    -- -- print (replace (Implies (Pred "P" [Var "x"]) (Pred "P" [Var "y"])) "x" 3)
-    -- print (processSequent (Sequent ([], [ast], 1)))
-
---   print (processLeft (Not (Pred "P" [Var "x"])))
-
---   print ast
+    let secs = map realToFrac times :: [Double]
+    print ("mean: " ++ (show (mean secs)))
+    print("variance: " ++ (show (sampleVariance secs)))
+    print ("std dev: " ++ (show (sampleStdDeviation secs)))

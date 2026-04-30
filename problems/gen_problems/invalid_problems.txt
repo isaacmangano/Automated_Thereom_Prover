@@ -255,13 +255,13 @@ fof(i85,conjecture,
     ((![X]: (h(X) => t(X)) & ~h(a)) => ~t(a)) ).
 
 fof(i86,conjecture,
-    ((p(a) & r(a)) => r(a)) ).
+    (?[X]: q(X) => ![X]: q(X)) ).
 
 fof(i87,conjecture,
     (alive(a) => ![X]: alive(X)) ).
 
 fof(i88,conjecture,
-    ((h(a) & alive(a)) => alive(a)) ).
+    (((p(X) => s(X)) & (q(X) => s(X))) => (p(X) => q(X))) ).
 
 fof(i89,conjecture,
     ((![X]: (s(X) => q(X)) & ~s(a)) => ~q(a)) ).
@@ -294,7 +294,7 @@ fof(i98,conjecture,
     (((p(X) => q(X)) & (t(X) => q(X))) => (p(X) => t(X))) ).
 
 fof(i99,conjecture,
-    ((r(a) & t(a)) => t(a)) ).
+    (s(a) => ![X]: s(X)) ).
 
 fof(i100,conjecture,
     ((![X]: (alive(X) => s(X)) & s(a)) => alive(a)) ).
@@ -378,7 +378,7 @@ fof(i126,conjecture,
     (?[X]: r(X) => ![X]: r(X)) ).
 
 fof(i127,conjecture,
-    ((q(a) & s(a)) => s(a)) ).
+    ((![X]: (h(X) => g(X)) & h(a)) => ~g(a)) ).
 
 fof(i128,conjecture,
     ((![X]: (t(X) => alive(X)) & t(a)) => ~alive(a)) ).
@@ -561,7 +561,7 @@ fof(i187,conjecture,
     (((q(X) => t(X)) & (p(X) => t(X))) => (q(X) => p(X))) ).
 
 fof(i188,conjecture,
-    ((![X]: (s(X) => alive(X)) & s(a)) => ~alive(a)) ).
+    ((alive(a) & g(a)) => happy(a)) ).
 
 fof(i189,conjecture,
     (q(a) => ![X]: q(X)) ).
